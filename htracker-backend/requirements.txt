@@ -1,0 +1,17 @@
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+sqlalchemy==2.0.43
+pydantic==2.11.9
+pydantic-settings==2.11.0
+email-validator==2.3.0
+python-jose[cryptography]==3.5.0
+passlib[bcrypt]==1.7.4
+bcrypt==3.2.2
+python-multipart==0.0.20
+# Optional PostgreSQL driver. Install manually if DATABASE_URL uses postgres.
+# psycopg2-binary==2.9.9
+pymysql==1.1.2
+python-dotenv==1.1.1
+websockets==15.0.1
+alembic==1.16.5
+pymongo==4.10.1
